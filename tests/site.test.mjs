@@ -20,6 +20,14 @@ before(async () => {
 })
 after(() => server?.close())
 
+test('View source opens the portfolio repository separately from the GitHub profile', () => {
+  assert.ok(home.includes('href="https://github.com/NEM907"'))
+  assert.match(
+    home,
+    /<a\s+href="https:\/\/github\.com\/NEM907\/nathanmartin\.dev"[^>]*target="_blank"[^>]*>\s*View source /,
+  )
+})
+
 test('The homepage renders every project and links to the public résumé', () => {
   assert.equal(home, readFileSync('dist/index.html', 'utf8'))
   assert.equal((home.match(/<article class="card"/g) || []).length, projects.length - 1)
