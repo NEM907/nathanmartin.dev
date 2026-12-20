@@ -1,0 +1,119 @@
+[
+  {
+    "slug": "emberfall",
+    "name": "Emberfall",
+    "art": "emberfall",
+    "tags": ["TypeScript", "Colyseus", "PixiJS", "PostgreSQL"],
+    "summary": "Explore Emberfall, my browser MMORPG. See in-game screenshots, follow a caravan and learn how I keep a world of nearly two million tiles running."
+  },
+  {
+    "slug": "prometheus",
+    "name": "Prometheus",
+    "art": "sword",
+    "tags": ["TypeScript", "WebSockets", "Redis"],
+    "summary": "The precursor to Emberfall. My server took about 5 ms per tick in a test with 150 simulated players.",
+    "parts": [
+      [
+        "Keeping players in sync",
+        "In my browser MMO, players need a consistent view of a moving world. I built the server in Node.js, wrote a binary WebSocket protocol for game updates, and implemented A* pathfinding."
+      ],
+      [
+        "How fast is a tick?",
+        "A tick is one update of the game world. I used bots to test the game from end to end and timed the server updates to see how much room I had left for game logic."
+      ],
+      [
+        "What came next",
+        "Prometheus taught me how to measure the cost of updating a shared world. I’m taking that experience into Emberfall, my next browser MMORPG."
+      ]
+    ]
+  },
+  {
+    "slug": "archway",
+    "name": "Archway SSO",
+    "art": "key",
+    "tags": ["Node.js", "PostgreSQL", "OpenID Connect"],
+    "summary": "One sign-in across five apps, with separate permissions for each.",
+    "parts": [
+      [
+        "Five apps, one identity",
+        "I built Archway ID so users can sign in once across five applications. Each app has a registered client and a consent screen that describes the access it’s requesting."
+      ],
+      [
+        "Where access ends",
+        "I implemented OAuth 2.0 authorization code flow with PKCE and signed OpenID Connect ID tokens. Access tokens are restricted to the service they’re intended for. Refresh tokens rotate on use, and the service detects reuse."
+      ]
+    ]
+  },
+  {
+    "slug": "oracle",
+    "name": "Oracle News Network",
+    "art": "news",
+    "tags": ["Rust", "Tauri", "Lua"],
+    "summary": "Players have contributed 13,000+ items and 2,600 quests through a shared gaming catalog.",
+    "parts": [
+      [
+        "From the game to the web",
+        "I built ONN Reporter in Lua and a Rust and Tauri companion app for Windows and Linux. They let players share information they discover in the game. Players have contributed records for more than 13,000 items and 2,600 quests."
+      ],
+      [
+        "The site",
+        "I also built real-time chat and a web dashboard for a Discord bot. A self-hosted model running through Ollama summarizes news articles."
+      ]
+    ],
+    "links": [
+      ["Visit the site", "https://oraclenewsnetwork.com/"],
+      ["Companion app source", "https://oraclenewsnetwork.com/companion/source"]
+    ]
+  },
+  {
+    "slug": "robot",
+    "name": "Soda Delivery Robot",
+    "art": "soda",
+    "tags": ["C", "C++", "Robotics"],
+    "summary": "A robot that opens the fridge and drives a soda over to my desk.",
+    "parts": [
+      [
+        "A very important delivery",
+        "I’ve been writing code for robots since high school. For this project, I used C and C++ to program a robot to open my refrigerator and bring a soda to my desk."
+      ],
+      [
+        "Why a soda?",
+        "It gave me a simple way to judge the whole project. If the robot could drive but couldn’t open the door, I’d still be thirsty. The little delivery bot on this site is my illustrated take on the project."
+      ]
+    ]
+  },
+  {
+    "slug": "drones",
+    "name": "Custom Drones",
+    "art": "drone",
+    "tags": ["Robotics", "Hardware"],
+    "summary": "My hands-on experiments with building flying machines.",
+    "parts": [
+      [
+        "From wheels to rotors",
+        "Building my own drones is another side of my robotics hobby. I’ve kept it going since I first started programming robots in high school."
+      ],
+      [
+        "Why I keep building",
+        "Working with hardware gives me a reason to step away from the screen and see how a design behaves in the real world. The illustration here is a playful sketch of a quadcopter."
+      ]
+    ]
+  },
+  {
+    "slug": "trading",
+    "name": "Trading Bot",
+    "art": "model",
+    "tags": ["Python", "PyTorch"],
+    "summary": "A stock trading experiment with a model that retrains every day.",
+    "parts": [
+      [
+        "A daily feedback loop",
+        "I built a stock trading bot with PyTorch. Each day it retrains on new data to evaluate its trading decisions and adjust how it weighs them."
+      ],
+      [
+        "The question behind it",
+        "How should yesterday’s choices influence the next decision? That’s the part I wanted to explore. The chart on this card is illustrative."
+      ]
+    ]
+  }
+]

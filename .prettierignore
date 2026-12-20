@@ -1,0 +1,5 @@
+dist/
+public/fonts/
+public/art/
+src/bot.svg
+package-lock.json

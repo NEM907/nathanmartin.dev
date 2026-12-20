@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 328"><defs><pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.5" fill="#333453"/></pattern>
+<g id="rotor" stroke="#1c1826" stroke-width="5" fill="#fff7e9" stroke-linecap="round"><rect x="-20" y="-29" height="47" width="40" rx="10" fill="#fcba32"/><ellipse cy="-30" rx="70" ry="10"/><path d="M-79-16q11 5 40 5M42-47q22 0 38 6" fill="none" stroke-width="4"/><path d="M-12-29v-8a12 11 0 1 1 24 0v8Z" fill="#9679f6"/></g></defs>
+<path fill="#afd6ff" d="M0 0h600v328H0z"/>
+<path fill="white" d="M0 190q24-44 57-20c-6-63 88-50 77 6 31-9 52 10 52 27H0Zm600-112c-27-18-49-6-56 6-5-52-78-41-78 5-28-9-44 12-45 22h179Z"/>
+<ellipse cx="304" cy="281" rx="131" ry="12" fill="url(#dots)"/>
+<g transform="translate(303 164) rotate(-9)" stroke="#1c1826" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="#ac90ff">
+<g fill="none"><path d="m-110-62 114 81 123-86" stroke-width="24"/><path d="m-110-62 114 81 123-86" stroke-width="11" stroke="#514c6b"/><path d="m-155-4 159 21 148-23" stroke-width="31"/><path d="m-155-4 159 21 148-23" stroke-width="19" stroke="#9077e7"/><path d="m-35 40-21 40h-27m120-40 21 40h27" stroke-width="9"/></g>
+<use href="#rotor" transform="translate(-114 -59) scale(.72)"/><use href="#rotor" transform="translate(120 -60) scale(.72)"/>
+<use href="#rotor" transform="translate(-155 -6)"/><use href="#rotor" transform="translate(155 -6)"/>
+<rect x="-80" y="-37" width="160" height="92" rx="41" fill="#8a6ae8"/><rect x="-80" y="-37" width="160" height="72" rx="36" fill="#fff8ed"/><rect x="-63" y="-13" width="126" height="30" rx="15" fill="#292438"/><circle cy="11" r="34"/><circle cy="11" r="20" fill="#312450"/><circle cx="-6" cy="4" r="7" fill="white" stroke="none"/><path d="M-38 0h-11m87 0h11" stroke="#ffdf55"/><path d="m-157 31-30 32m53-28-20 23m298-24 24 35m-50-29 11 20" stroke-width="4"/></g></svg>

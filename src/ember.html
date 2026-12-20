@@ -1,0 +1,292 @@
+<div class="ef">
+  <div class="ef-hero">
+    <img
+      src="/art/emberfall.svg"
+      width="600"
+      height="328"
+      alt="Concept art of a traveler resting by a campfire above a valley at sunset."
+    />
+    <div class="ef-intro">
+      <div class="eyebrow"><span></span>In development</div>
+      <h2 id="project-name">Emberfall</h2>
+      <p>
+        I’m building a browser MMORPG set in Avenfel. Forge gear in Hearthvale or brave the Mossy
+        Barrow with friends. Log off and the caravans keep rolling.
+      </p>
+      <div class="ef-shortcuts">
+        <button type="button" data-jump=".ef-delivery h3">Try a delivery {{down}}</button>
+        <button type="button" data-jump=".ef-notes h3">How it works {{down}}</button>
+      </div>
+    </div>
+    <small>Concept art</small>
+  </div>
+  <ul class="ef-stats" aria-label="Avenfel at a glance">
+    <li>
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path
+          fill="#302344"
+          d="M0 6h4V4h4V2h2v2h4v2h4V4h4V2h2v17h-4v2h-4v1h-2v-1h-4v-2H6v1H4v2H0z"
+        />
+        <path fill="#ffde80" d="M2 8h3V6h3v11H5v1H2zM16 8h4V6h2v11h-3v2h-3z" />
+        <path fill="#f4a55d" d="M8 5h2v1h3v2h3v11h-3v-1h-3v-1H8z" />
+        <path fill="#cf4d62" d="M16 10h2V8h2v2h2v2h-2v2h-2v-2h-2z" />
+        <path fill="#4e7166" d="M4 11h2v2h2v2H6v-2H4zM10 12h2v2h-2z" />
+      </svg>
+      <span><b>25</b> regions</span>
+    </li>
+    <li>
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path fill="#302344" d="M4 2h16v3h2v3h2v5h-2v9H2v-9H0V8h2V5h2z" />
+        <path fill="#ffa65f" d="M4 13h16v7H4z" />
+        <path fill="#51305a" d="M6 14h12v3H6z" />
+        <path fill="#ee6075" d="M6 4h12v2h2v3h2v2H2V9h2V6h2z" />
+        <path fill="#fff6d9" d="M7 4h3v4H9v3H6V8h1zM14 4h3v4h1v3h-3V8h-1z" />
+        <path fill="#ffed95" d="M8 15h2v2H8zM4 18h16v1H4z" />
+      </svg>
+      <span><b>23</b> markets</span>
+    </li>
+    <li>
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path
+          fill="#302344"
+          d="M10 0h4v3h7v2h2v2h-2v2h-7v2h4v7h-4v4h4v2H6v-2h4v-4H4v-2H2v-3h2v-2h6V9H5V3h5z"
+        />
+        <path fill="#d99261" d="M11 2h2v20h-2z" />
+        <path fill="#ffd280" d="M7 5h13v2H7z" />
+        <path fill="#7adcc6" d="M5 13h11v3H5z" />
+      </svg>
+      <span><b>24</b> trade routes</span>
+    </li>
+    <li>
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path
+          fill="#dc7636"
+          d="M10 0h4v4h-4zM10 20h4v4h-4zM0 10h4v4H0zM20 10h4v4h-4zM3 3h3v3H3zM18 3h3v3h-3zM3 18h3v3H3zM18 18h3v3h-3z"
+        />
+        <path fill="#302344" d="M9 5h6v2h2v2h2v6h-2v2h-2v2H9v-2H7v-2H5V9h2V7h2z" />
+        <path fill="#ffba36" d="M9 7h6v2h2v6h-2v2H9v-2H7V9h2z" />
+        <path fill="#fff9a5" d="M9 8h5v2h-4v3H8v-3h1z" />
+      </svg>
+      <span><b>40 min</b> per game day</span>
+    </li>
+  </ul>
+
+  <div class="ef-body">
+    <div class="ef-gallery" role="group" aria-label="Emberfall screenshots">
+      <div class="ef-title">
+        <h3>Inside Avenfel</h3>
+        <span>Game screenshots</span>
+      </div>
+      <div class="ef-frames">
+        <button
+          type="button"
+          class="ef-enlarge"
+          aria-haspopup="dialog"
+          aria-label="Enlarge screenshot"
+        >
+          <img
+            width="1440"
+            height="900"
+            src="/art/emberfall/night.jpg"
+            alt="Nem stands between two flames in the lamplit town square of Hearthvale."
+          />
+          <span>{{out}}</span>
+        </button>
+        <div class="ef-thumbs" role="group" aria-label="Choose a screenshot">
+          <button type="button" aria-pressed="true" aria-label="Hearthvale">
+            <img
+              src="/art/emberfall/night.jpg"
+              alt="Nem stands between two flames in the lamplit town square of Hearthvale."
+              width="1440"
+              height="900"
+            />
+            <span>Hearthvale</span>
+            <span hidden
+              >Every player sees the same time of day. The server sends the in-game minute, and the
+              browser uses it to shade the streets and light the lamps. A full day takes 40
+              minutes.</span
+            >
+          </button>
+          <button type="button" aria-pressed="false" aria-label="World map">
+            <img
+              src="/art/emberfall/map.jpg"
+              alt="Map of Avenfel with Pinecross and Bell Foundry in the northwest and Hearthvale near the center of the western roads."
+              width="1440"
+              height="900"
+            />
+            <span>World map</span>
+            <span hidden
+              >Look in the northwest for Bell Foundry and Pinecross. Those are the stops in the demo
+              below. The atlas and the server use the same coordinates, so a map pin points to a
+              specific tile in the world.</span
+            >
+          </button>
+          <button type="button" aria-pressed="false" aria-label="Skill web">
+            <img
+              src="/art/emberfall/skills.jpg"
+              alt="A circular web of skills with Keen Eye selected and suggested starting points beside it."
+              width="1440"
+              height="900"
+            />
+            <span>Skill web</span>
+            <span hidden
+              >Pick a talent and the game works backward to find a path from a skill you know. It
+              tracks the points left at each step so a cheap early choice won’t leave you short at
+              the end.</span
+            >
+          </button>
+          <button type="button" aria-pressed="false" aria-label="Camp">
+            <img
+              src="/art/emberfall/camp.jpg"
+              alt="Emberfall’s character selection screen showing Nem beside a campfire overlooking a lakeside village."
+              width="1440"
+              height="900"
+            />
+            <span>Camp</span>
+            <span hidden
+              >One account can hold up to eight adventurers. I save each character separately and
+              test that their progress stays with them when you switch characters, archive one or
+              restore it.</span
+            >
+          </button>
+        </div>
+      </div>
+      <p class="ef-caption" aria-live="polite" aria-atomic="true"></p>
+      <dialog class="ef-viewer" aria-label="Full-size game screenshots">
+        <div class="ef-pan"><img alt="" width="1440" height="900" /></div>
+        <div>
+          <button type="button" aria-label="Previous screenshot">{{arrow}}</button>
+          <span aria-live="polite"></span>
+          <button type="button" aria-label="Next screenshot">{{arrow}}</button>
+          <button type="button" class="ef-zoom" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Close screenshot">{{close}}</button>
+        </div>
+      </dialog>
+    </div>
+
+    <div class="ef-title ef-delivery">
+      <h3 tabindex="-1">The road to Pinecross</h3>
+      <span>Illustrated demo</span>
+    </div>
+    <p>
+      Fenn leaves Bell Foundry with four units of iron ore. Try both trips. Pinecross only pays for
+      what arrives.
+    </p>
+    <div class="ef-trip" role="group" aria-label="Simulate a delivery">
+      <canvas
+        width="432"
+        height="116"
+        aria-label="An illustrated cart on the mountain road from Bell Foundry to Pinecross"
+        role="img"
+      ></canvas>
+      <div class="ef-route">
+        <span>Bell Foundry</span>
+        <input type="range" aria-label="Journey progress" min="0" max="100" value="0" step="1" />
+        <span>Pinecross</span>
+      </div>
+      <div class="ef-panel">
+        <div class="ef-controls">
+          <div role="group" aria-label="Trip conditions">
+            <button type="button" aria-pressed="true" data-trip="safe">Safe passage</button>
+            <button type="button" aria-pressed="false" data-trip="attack">Beast attack</button>
+          </div>
+          <button type="button" class="ef-go">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true">
+              <path d="M2 1v12l11-6Z" /></svg
+            ><span>Send cart</span>
+          </button>
+        </div>
+        <div class="ef-result">
+          <div class="ef-cargo" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <div role="status" aria-atomic="true">
+            Fenn loads four units of iron ore at Bell Foundry.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <p class="ef-tale">
+      <strong>Fenn remembers the trip.</strong> In the game, the driver can take a full load or
+      travel light. The server uses past deliveries, local shortages and reports of danger to weigh
+      that choice. Fenn and the guard each learn from the outcome once the sale is complete.
+    </p>
+
+    <div class="ef-notes">
+      <h3 tabindex="-1">From Prometheus to Emberfall</h3>
+      <p>
+        I built Prometheus to learn how to keep players in sync. For Emberfall, I wanted the world
+        to keep changing even when the player count hits zero.
+      </p>
+      <p>
+        My TypeScript server runs the entire outdoor world in one Colyseus room. A caravan takes
+        goods off a shop’s shelves when it leaves. I save its cargo and delays in PostgreSQL, so
+        reloading a trip won’t magically refill a damaged cart.
+      </p>
+      {{TECH}}
+    </div>
+    <div class="ef-tests">
+      <h3>Under the hood</h3>
+      <details>
+        <summary>How do nearly two million tiles fit in a browser?</summary>
+        <p>
+          Avenfel spans 1,536 × 1,280 tiles. The client and server build the same terrain from
+          shared TypeScript definitions. The server groups nearby objects into 32 × 32 cells to
+          decide which updates each player needs.
+        </p>
+        <p>
+          On the client, PixiJS draws the terrain in smaller 8 × 8 blocks around the camera. I leave
+          extra room below the screen so a tower stays visible when its base moves out of view.
+        </p>
+      </details>
+      <details>
+        <summary>What if someone shuts a gate while you’re walking?</summary>
+        <p>
+          Click a destination and the server finds a route with A*. Every 600 milliseconds it
+          advances the simulation and checks the next step against the current map. If a gate
+          closes, you stop there. The browser smooths the movement between updates.
+        </p>
+      </details>
+      <details>
+        <summary>Two players click Buy. Who gets the last roll?</summary>
+        <p>
+          Both players can see the same offer from a courier. When a purchase arrives, the server
+          checks the current stock and price again before it exchanges coins for the roll.
+        </p>
+        <p>
+          My test starts with two orchard rolls. One sells, then two bots try to buy the last one at
+          the same time. I check for exactly two rolls between their bags, two payments in the till
+          and no offer left on either screen.
+        </p>
+      </details>
+      <details>
+        <summary>Can a caravan move with zero players online?</summary>
+        <p>
+          An automated test records where the caravan drivers are before anyone connects. It joins
+          the world with one player, disconnects them, then checks that the drivers keep moving in
+          the same world.
+        </p>
+      </details>
+      <details>
+        <summary>Can you lose a log halfway through crafting?</summary>
+        <p>
+          Queue two torches with two logs and some linen thread, then walk away. Your workcloth
+          folds up and crafting pauses. The server only spends ingredients when a torch is ready, so
+          the number of logs left plus torches made should still equal two. The test resumes the job
+          and checks for two torches and zero logs.
+        </p>
+      </details>
+      <details>
+        <summary>Who gets the loot after a boss fight?</summary>
+        <p>
+          I send a test party of two melee fighters, two archers and a mage through three dungeons.
+          After each boss, the test checks that all five characters have a fresh loot bag of their
+          own.
+        </p>
+      </details>
+    </div>
+    <div class="project-links">
+      {{PRECURSOR}}
+      <button type="button" class="text-btn copy-link" aria-live="polite">Copy project link</button>
+    </div>
+  </div>
+</div>

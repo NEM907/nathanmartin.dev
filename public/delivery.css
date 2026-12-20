@@ -1,0 +1,49 @@
+.delivery-scene .demo-top {
+  flex-wrap: wrap;
+  padding-block: 5px;
+}
+.delivery-scene .demo-top button {
+  border-radius: 7px;
+  color: #271b3f;
+  background: #ffcf55;
+  padding-inline: 11px;
+}
+.delivery-scene .route-stop {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 11px 13px;
+  font-weight: 700;
+  font-size: 0.94rem;
+  letter-spacing: -0.01em;
+}
+.route-stop span {
+  margin-right: auto;
+}
+.route-stop i {
+  background: var(--line);
+  width: 16px;
+  height: 7px;
+  border-radius: 1px;
+}
+.route-stop i.lit {
+  background: var(--primary);
+}
+@container (max-width:305px) {
+  .delivery-scene .demo-top {
+    font-size: 0.68rem;
+    padding-inline: 8px;
+    gap: 2px;
+  }
+  .delivery-scene .demo-top button {
+    font-size: 0.79rem;
+    padding-inline: 7px;
+  }
+  .delivery-scene .route-stop {
+    font-size: 0.85rem;
+    padding-inline: 9px;
+  }
+  .route-stop i {
+    width: 11px;
+  }
+}

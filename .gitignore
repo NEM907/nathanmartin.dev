@@ -1,0 +1,29 @@
+# Generated files and dependencies
+/node_modules/
+/dist/
+/coverage/
+/output/
+/.playwright-cli/
+
+# Local state and hosting configuration
+/ops/
+/data/
+/private/
+/keys/
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.crt
+*.log
+*.pdf
+*.zip
+scores.json
+scores.json.tmp
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

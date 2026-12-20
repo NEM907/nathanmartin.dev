@@ -1,0 +1,23 @@
+{
+  "name": "nathanmartin.dev",
+  "version": "1.0.0",
+  "private": true,
+  "author": "Nathan Martin",
+  "description": "My portfolio, interactive engineering demos and a pixel arcade game about a soda delivery robot.",
+  "license": "UNLICENSED",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "npm run build && node server/index.mjs",
+    "test": "npm run build && node --test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "prettier": "3.8.1",
+    "typescript": "5.9.3"
+  }
+}

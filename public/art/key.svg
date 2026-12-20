@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 328" fill="none">
+<defs><pattern id="d" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.5" fill="#321e62"/></pattern><path id="key" fill-rule="evenodd" d="M-5-32h144l18 18v39l-34 1V7h-19v29H73V9H56v19H-6a81 81 0 1 1 1-60ZM-78-21a21 21 0 1 0 .1 0Z"/><path id="s" d="M0-25Q4-4 21 0 4 4 0 25-4 4-21 0-4-4 0-25Z"/></defs>
+<path fill="#cbb5ff" d="M0 0h600v328H0z"/>
+<g stroke="#af8fef" stroke-width="4"><path d="M0 126h73l37-37h48M0 154h117M0 195h94l51 51h33m424-55h-58l-41 41h-63m160-67h-89m89-36h-94l-63-63h-24"/><g fill="#b194f1"><circle cx="114" cy="154" r="6"/><circle cx="158" cy="89" r="6"/><circle cx="178" cy="246" r="6"/><circle cx="440" cy="232" r="6"/><circle cx="510" cy="165" r="6"/><circle cx="419" cy="66" r="6"/></g></g>
+<g stroke="#1c1826" stroke-linejoin="round" stroke-linecap="round" stroke-width="6">
+ <g transform="translate(308 157) rotate(-28)">
+  <use href="#key" x="12" y="31" fill="url(#d)" stroke="none"/>
+  <use href="#key" y="15" fill="#ee882b"/><use href="#key" fill="#ffca43"/>
+  <path d="M-110-49q38-31 76 2M4-19h124" stroke="#fff5b9" stroke-width="8"/><path d="M3-1h98M-55 42q19-3 30-21" stroke="#db782a" stroke-width="5"/>
+  <path d="M-78-21a21 21 0 1 0 .1 0Z" stroke="none" fill="#ccaff8"/><circle cx="-78" r="21"/>
+  <path d="M-97 9a21 21 0 0 1 38 0" fill="#dc8125" stroke-width="5"/>
+  <path d="M-122-4c-6-42 36-72 72-56" stroke="#fff8dd" stroke-width="6"/>
+ </g>
+ <g fill="#fffcf2" stroke-width="4"><use href="#s" transform="translate(168 83)"/><use href="#s" transform="translate(404 232) scale(.8)"/><use href="#s" transform="translate(440 208) scale(.45)"/></g>
+ <path d="m445 81 27-9m-17 26 20 3M319 57l-2-20m-16 26-12-18" stroke-width="5"/>
+</g></svg>
+

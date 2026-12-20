@@ -1,0 +1,139 @@
+<section id="lab" class="wrap lab">
+  <h2>{{spark}}My homelab</h2>
+  <div class="rack-story">
+    <div class="lab-art">
+      <svg viewBox="0 0 300 188" aria-hidden="true" shape-rendering="crispEdges">
+        <defs>
+          <g id="blade">
+            <path fill="#201932" d="M0 0h138v27H0z" />
+            <path fill="#655790" d="M3 2h132v21H3z" />
+            <path fill="#3c365d" d="M4 5h130v17H4z" />
+            <path fill="#241e3d" d="M8 7h62v12H8zM78 7h30v12H78z" />
+            <path
+              fill="#8172ac"
+              d="M12 10h5v6h-5zm9 0h5v6h-5zm9 0h5v6h-5zm9 0h5v6h-5zm9 0h5v6h-5zm9 0h5v6h-5zM82 11h21v4H82z"
+            />
+            <path fill="#ffca53" d="M113 10h5v5h-5z" />
+            <path class="led" fill="#71ffe1" d="M122 10h5v5h-5z" />
+          </g>
+          <path id="lab-glint" d="M-2-7h4v5h5v4H2v5h-4V2h-5v-4h5Z" />
+        </defs>
+        <path fill="#8777b6" opacity=".5" d="M48 162h211v5H48zm17 5h172v4H65z" />
+        <g fill="#faf1d4">
+          <use href="#lab-glint" x="32" y="69" />
+          <use href="#lab-glint" x="250" y="35" />
+          <use href="#lab-glint" x="268" y="93" />
+        </g>
+        <path fill="none" stroke="#312447" stroke-width="8" d="M75 95H46v43h25m137-17h40v25h-29" />
+        <path fill="none" stroke="#ffbe45" stroke-width="3" d="M75 95H46v43h25m137-17h40v25h-29" />
+        <path fill="#211a36" d="M65 53h23V43h125v5h10v5h11v97h-8v7h-8v8h-15v-7H86v7H72v-7h-7Z" />
+        <path fill="#8b79b9" d="M89 47h122v5h10v5H72v-2h17z" />
+        <path fill="#453962" d="M218 58h12v91h-12z" />
+        <use href="#blade" x="73" y="65" />
+        <use href="#blade" x="73" y="95" />
+        <use href="#blade" x="73" y="125" />
+        <path fill="none" stroke="#251c3b" stroke-width="7" d="M88 78h-8v16h20v14m8-30v15h21v15" />
+        <path fill="none" stroke="#ff8bb4" stroke-width="3" d="M88 78h-8v16h20v14" />
+        <path fill="none" stroke="#71e6ff" stroke-width="3" d="M108 78v15h21v15" />
+        <path
+          fill="#241934"
+          d="M100 27h40v24h-40zM103 23h34v4h-34zm15 28h5v4h-5zm-11 4h27v3h-27z"
+        />
+        <path fill="#41365f" d="M103 28h34v19h-34z" />
+        <path fill="none" stroke="#83f7cb" stroke-width="2" d="M106 39h7v-6h5v11h5v-8h5v3h6" />
+        <path fill="#221b31" d="M176 37h24v6h-3v12h-18V43h-3z" />
+        <path fill="#ffcf56" d="M179 40h18v2h-18zm3 4h12v8h-12z" />
+        <path fill="#177e71" d="M187 38V25h-8v-5h-6V12h7v5h5v5h4v5h5v-7h9v8h-5v4h-6v6z" />
+        <path fill="#8ee484" d="M175 13h4v4h-4zm21 9h6v3h-6z" />
+        <rect
+          class="bay"
+          x="71"
+          y="64"
+          width="142"
+          height="29"
+          stroke="#ffe88f"
+          stroke-width="2"
+          fill="none"
+        />
+      </svg>
+      <div class="live" role="status" id="uptime">Checking this site…</div>
+    </div>
+    <div class="inside">
+      <h3>You’re visiting it right now.</h3>
+      <p>
+        I host this portfolio on my own hardware. Pick a layer to see what happens between your
+        browser and my server.
+      </p>
+      <div class="layers" role="group" aria-label="Explore the server rack">
+        <button aria-pressed="true">Network</button><button aria-pressed="false">Apps</button
+        ><button aria-pressed="false">Hardware</button>
+      </div>
+      <div class="layer" aria-live="polite">
+        <div>
+          <strong>Cloudflare + Caddy</strong>
+          <p>
+            Cloudflare handles the public address. Caddy reads the requested hostname and routes the
+            connection to the right site.
+          </p>
+        </div>
+        <div hidden>
+          <strong>Node.js + Linux</strong>
+          <p>
+            A small Node.js service serves this page and the arcade scores. I deploy each release
+            separately and check that the site responds before leaving it live.
+          </p>
+        </div>
+        <div hidden>
+          <strong>Proxmox + Docker</strong>
+          <p>
+            I split workloads across Linux virtual machines in Proxmox. I also use Docker to keep
+            applications and their dependencies together.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="wrap log" id="devlog">
+  <h2>{{spark}}Developer log</h2>
+  <details>
+    <summary><span>Emberfall</span>Who moves the caravans when nobody’s online?</summary>
+    <p>
+      Imagine leaving a town just ahead of a caravan, logging off, then coming back hours later.
+      Should the caravan still be parked outside the gate?
+    </p>
+    <p>
+      I start Emberfall’s outdoor world when the server starts. One test tracks the caravan drivers
+      before anyone joins, connects a single player, then disconnects them. It checks that the
+      drivers keep moving in the same world.
+    </p>
+    <a href="/projects/emberfall/" data-project="emberfall"
+      >Follow a caravan to Pinecross {{arrow}}</a
+    >
+  </details>
+  <details>
+    <summary><span>Soda Run</span>The dash that went backward</summary>
+    <p>
+      The first dash moved the robot 49 pixels forward on the screen, then pulled it all the way
+      back. A frame-by-frame test caught 15 steps where the robot actually lost ground.
+    </p>
+    <p>
+      Now the camera follows the bot and the course advances an extra 49 pixels. A test compares two
+      runs, one with a dash and one without, to make sure the lead never disappears.
+    </p>
+    <button type="button" class="text-btn" data-arcade>Try the dash {{gamepad}}</button>
+  </details>
+  <details>
+    <summary><span>Archway SSO</span>One login, five different sets of permissions</summary>
+    <p>
+      Signing in once is convenient. Giving one app access to everything would be a problem. I
+      registered each app separately and built a consent screen so people can see what each one
+      requests.
+    </p>
+    <p>
+      Each access token is meant for one service. The interactive example lets you change one app’s
+      access and check what happens to the other four.
+    </p>
+    <a data-project="archway" href="/projects/archway/">Try the sign-in demo {{arrow}}</a>
+  </details>
+</section>

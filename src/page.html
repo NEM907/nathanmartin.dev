@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    {{METADATA}}
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/art/nem.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/fonts/bricolage-grotesque-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/dm-sans-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <script src="/theme.js"></script>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/arcade.css" />
+    <link rel="stylesheet" href="/portfolio.css" />
+    <link rel="stylesheet" href="/ember.css" />
+    <link rel="stylesheet" href="/demos.css" />
+    <link rel="stylesheet" href="/delivery.css" />
+    <link rel="stylesheet" href="/badges.css" />
+    <script src="/sky.js" defer></script>
+    <script src="/sprites.js" defer></script>
+    <script src="/soundtrack.js" defer></script>
+    <script src="/run.js" defer></script>
+    <script src="/demos.js" defer></script>
+    <script src="/delivery.js" defer></script>
+    <script src="/road.js" defer></script>
+    <script src="/ember.js" defer></script>
+    <script src="/site.js" defer></script>
+    <script src="/arcade.js" defer></script>
+    <script src="/badges.js" defer></script>
+    <script src="/lab.js" defer></script>
+  </head>
+  <body id="top">
+    <a href="#main" class="skip">Skip to content</a>
+    <svg class="library" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <symbol id="gamepad" viewBox="0 0 34 25">
+          <path
+            fill="#ab8bff"
+            stroke="#20182a"
+            stroke-width="2"
+            d="M10 4.5h14c4 0 5 3 6 6l2 8c1 6-5 6-8 2l-2-3H12l-3 4c-3 3-8 2-7-3l2-9q1-5 6-5Z"
+          />
+          <path d="M8 11h6m-3-3v6" stroke="#211a2e" stroke-width="2.5" />
+          <circle cx="22" cy="12" r="1.9" fill="#fff" stroke="none" />
+          <circle cx="26" cy="9" r="1.9" fill="#ffe06a" stroke="none" />
+        </symbol>
+        <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6" /></symbol>
+        <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" /></symbol>
+        <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7" /></symbol>
+        <symbol id="pin" viewBox="0 0 24 24">
+          <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+          <circle cx="12" cy="10" r="2.7" />
+        </symbol>
+        <symbol id="github" viewBox="0 0 24 24">
+          <path
+            fill="currentColor"
+            stroke="none"
+            d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.8-.26.8-.57v-2.2c-3.25.7-3.93-1.38-3.93-1.38-.53-1.35-1.3-1.7-1.3-1.7-1.06-.73.08-.72.08-.72 1.17.08 1.78 1.2 1.78 1.2 1.04 1.79 2.73 1.27 3.4.97.1-.75.4-1.27.74-1.56-2.6-.3-5.32-1.3-5.32-5.79 0-1.28.46-2.33 1.2-3.15-.12-.29-.51-1.48.12-3.1 0 0 .98-.32 3.2 1.2a11 11 0 0 1 5.84 0c2.23-1.52 3.2-1.2 3.2-1.2.64 1.62.25 2.81.12 3.1.75.82 1.2 1.87 1.2 3.15 0 4.5-2.73 5.48-5.34 5.77.42.36.8 1.08.8 2.18v3.23c0 .31.2.68.8.57A11.6 11.6 0 0 0 12 .7Z"
+          />
+        </symbol>
+        <symbol id="linkedin" viewBox="0 0 24 24">
+          <path
+            fill="currentColor"
+            stroke="none"
+            fill-rule="evenodd"
+            d="M3 1.2h18q1.8 0 1.8 1.8v18q0 1.8-1.8 1.8H3q-1.8 0-1.8-1.8V3q0-1.8 1.8-1.8ZM4.5 9h3.2v10H4.5zm1.6-5.1a1.88 1.88 0 1 0 0 3.76 1.88 1.88 0 0 0 0-3.76ZM10 9v10h3.1v-5c0-3 3.5-3.5 3.5 0v5h3.1v-5.8c0-5.5-5-5.2-6.7-3V9Z"
+          />
+        </symbol>
+        <symbol id="spark" viewBox="0 0 44 44">
+          <path d="M22 2v40M2 22h40M8 8l28 28M8 36 36 8" stroke-width="6" />
+        </symbol>
+        <symbol id="monitor" viewBox="0 0 24 24">
+          <rect x="2" y="3" width="20" height="14" rx="3" />
+          <path d="M8 21h8m-4-4v4M6 8h.25M9 8h.25" />
+        </symbol>
+        <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6" /></symbol>
+        <symbol id="moon" viewBox="0 0 24 24">
+          <path d="M20.8 14A9 9 0 0 1 10 3.2a9 9 0 1 0 10.8 10.8Z" />
+          <path d="M17 3v6m-3-3h6" stroke-width="1.7" />
+        </symbol>
+        <symbol id="sun" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="4" />
+          <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" />
+        </symbol>
+        <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5" /></symbol>
+        <symbol id="menu" viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20" /></symbol>
+      </defs>
+    </svg>
+    <header class="wrap topbar">
+      <a class="brand" href="#top" aria-label="Nem, home"
+        ><img src="/art/nem.svg" width="45" height="40" alt="" />nem<span>.</span></a
+      >
+      <nav id="nav" aria-label="Main navigation">
+        <a href="#projects">Projects</a><a href="#about">About</a
+        ><a href="#experience">Experience</a><a href="#lab">Lab</a
+        ><button type="button" data-arcade class="arcade-link">{{gamepad}} Arcade</button
+        ><a class="sm-contact" href="#contact">Contact</a>
+      </nav>
+      <div class="tools">
+        <button type="button" data-arcade class="icon-btn mobile-arcade" aria-label="Open arcade">
+          {{gamepad}}
+        </button>
+        <div class="appearance">
+          <button
+            type="button"
+            class="icon-btn theme"
+            aria-label="Color theme"
+            aria-controls="theme-options"
+            aria-expanded="false"
+            title="Color theme"
+          >
+            {{monitor}}{{sun}}{{moon}}
+          </button>
+          <div id="theme-options" role="group" aria-label="Color theme" hidden>
+            <button type="button" data-mode="system">{{monitor}}System{{check}}</button>
+            <button type="button" data-mode="light">{{sun}}Light{{check}}</button>
+            <button type="button" data-mode="dark">{{moon}}Dark{{check}}</button>
+          </div>
+        </div>
+        <a href="#contact" class="button compact">Let’s talk {{out}}</a>
+        <button
+          type="button"
+          class="icon-btn burger"
+          aria-expanded="false"
+          aria-label="Navigation menu"
+          aria-controls="nav"
+        >
+          {{menu}}{{close}}
+        </button>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero wrap" aria-label="Introduction">
+        <div class="intro">
+          <div class="status"><span></span>Open to 2027 software engineering internships</div>
+          <h1>
+            Hey, I’m
+            <span
+              >Nem<svg viewBox="0 0 215 23" preserveAspectRatio="none" aria-hidden="true">
+                <path
+                  d="M4 17Q72 -2 211 8Q117 4 60 20"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="5"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                /></svg></span
+            >.
+          </h1>
+          <p>
+            I’m <strong>Nathan Martin</strong>, a software engineering student, lifelong gamer and
+            robotics nerd. I build multiplayer game servers, sign-in systems and the occasional
+            robot to save me a trip to the fridge.
+          </p>
+          <div class="degree">WGU · Expected graduation December 2027</div>
+          <div class="actions">
+            <a href="#projects" class="button primary">View projects {{down}}</a
+            ><a href="https://nathanmartin.dev/nathan-martin-resume.pdf" class="button"
+              >Résumé {{out}}</a
+            >
+          </div>
+          <div class="profiles">
+            <a href="https://github.com/NEM907" aria-label="Nem on GitHub">{{github}}GitHub</a>
+            <a href="https://www.linkedin.com/in/nem907/" aria-label="Nathan Martin on LinkedIn"
+              >{{linkedin}}LinkedIn</a
+            >
+            <span class="location">{{pin}}St. Louis, MO</span>
+          </div>
+          <div class="relocation">Open to remote work and relocation</div>
+        </div>
+        <div class="stage">
+          <button
+            type="button"
+            class="mascot"
+            aria-label="Get a virtual soda from the delivery robot"
+          >
+            {{BOT}}
+            <span class="prompt"
+              ><span class="mouse-text">Click</span><span class="tap-text">Tap</span> for soda!<svg
+                viewBox="0 0 87 52"
+                aria-hidden="true"
+              >
+                <path
+                  d="M4 47C35 55 77 36 76 5M64 16 77 4l7 17"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                /></svg
+            ></span>
+            <span class="pop" aria-hidden="true"></span>
+          </button>
+          <span class="visually-hidden" role="status" id="delivery"></span>
+          <a class="meet-bot" data-project="robot" href="/projects/robot/" hidden
+            >Meet the real robot {{arrow}}</a
+          >
+        </div>
+      </section>
+      <section class="wrap stats" aria-label="Engineering highlights">
+        <a href="/projects/prometheus/" data-project="prometheus"
+          ><canvas width="52" height="52" aria-hidden="true"></canvas
+          ><span><strong data-number="150">150</strong>Simulated players in Prometheus</span></a
+        >
+        <a href="/projects/prometheus/" data-project="prometheus"
+          ><canvas width="52" height="52" aria-hidden="true"></canvas
+          ><span
+            ><strong>~<span data-number="5">5</span> ms</strong>Per game update in that test</span
+          ></a
+        >
+        <a href="/projects/archway/" data-project="archway"
+          ><canvas width="52" height="52" aria-hidden="true"></canvas
+          ><span><strong data-number="5">5</strong>Apps sharing one Archway login</span></a
+        >
+      </section>
+      <section class="wrap work" id="projects">
+        <div class="section-bar">
+          <h2>{{spark}}Selected projects</h2>
+          <button class="text-btn" id="all" aria-controls="cards" aria-expanded="false">
+            <span>View all 7</span> {{arrow}}
+          </button>
+        </div>
+        {{FEATURE}}
+        <div class="cards" id="cards">{{CARDS}}</div>
+      </section>
+      <section class="wrap bio" id="about">
+        <div class="bio-grid">
+          <div>
+            <h2>{{spark}}About me</h2>
+            <p>
+              I started writing C and C++ for robots in high school. Somewhere along the way, I
+              decided the trip from my desk to the fridge was
+              <a data-project="robot" href="/projects/robot/">an engineering problem</a>.
+            </p>
+            <p>
+              Playing games got me curious about how a whole party stays in sync. I built
+              <a data-project="prometheus" href="/projects/prometheus/">Prometheus</a> to test my
+              ideas. Now I’m building
+              <a data-project="emberfall" href="/projects/emberfall/">Emberfall</a>, a world that
+              keeps moving while you’re away.
+            </p>
+            <p>
+              These days I split my time between software engineering at Western Governors
+              University, in-home sales at AT&amp;T, and building tools for small businesses through
+              Archway Point. Outside of work, I build custom drones and run my own servers.
+            </p>
+          </div>
+          <div class="toolbox">
+            <h3>What I work with</h3>
+            <dl>
+              <dt>Languages</dt>
+              <dd>TypeScript, Python, C, C++, Rust, Java, Lua, SQL</dd>
+              <dt>Backend &amp; data</dt>
+              <dd>Node.js, FastAPI, PostgreSQL, MySQL, Redis, WebSockets</dd>
+              <dt>Systems &amp; ML</dt>
+              <dd>Linux, Docker, Proxmox, Caddy, PyTorch, Ollama</dd>
+            </dl>
+          </div>
+        </div>
+      </section>
+      <section class="wrap path" id="experience">
+        <h2>{{spark}}Experience &amp; education</h2>
+        <article>
+          <div class="time">2026 to present</div>
+          <div>
+            <h3>AT&amp;T <span>·</span> In-Home Expert</h3>
+            <p>
+              I meet customers during fiber installations, learn how they use their devices, and
+              recommend wireless plans that fit their needs.
+            </p>
+          </div>
+        </article>
+        <article>
+          <div class="time">Mar 2025 to present</div>
+          <div>
+            <h3>
+              <a href="https://archwaypoint.com/">Archway Point LLC {{out}}</a>
+              <span>·</span> Founder &amp; Director
+            </h3>
+            <p>
+              I scope and deliver websites and IT services for small businesses in the St. Louis
+              area. I also built a call center workspace and a console for managing leads.
+            </p>
+          </div>
+        </article>
+        <article>
+          <div class="time">Expected Dec 2027</div>
+          <div>
+            <h3>Western Governors University</h3>
+            <p>Bachelor of Science in Software Engineering</p>
+          </div>
+        </article>
+      </section>
+      {{LAB}}
+      <section class="wrap contact" id="contact">
+        <div class="contact-inner">
+          <h2>Let’s build something cool<span>.</span></h2>
+          <p>
+            Looking for a software engineering intern who builds things for fun? I’m based in St.
+            Louis and open to remote work or relocation for 2027.
+          </p>
+          <div class="mail">
+            <a href="mailto:me@nathanmartin.dev">me@nathanmartin.dev</a>
+            <button id="copy-mail" type="button" aria-live="polite">Copy email</button>
+          </div>
+          <div class="actions">
+            <a class="button primary" href="https://www.linkedin.com/in/nem907/"
+              >Connect on LinkedIn {{out}}</a
+            ><a class="button" href="https://nathanmartin.dev/nathan-martin-resume.pdf"
+              >Open résumé {{out}}</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <a class="brand" href="#top" aria-label="Back to top"
+        ><img src="/art/nem.svg" width="36" height="32" alt="" />nem<span>.</span></a
+      >
+      <p>© Nathan “Nem” Martin <span>·</span> Powered by soda</p>
+      <button type="button" class="text-btn" id="badges">Badges</button
+      ><button type="button" class="text-btn motion">Pause motion</button
+      ><a href="#top" class="text-btn">Back to top {{down}}</a>
+    </footer>
+    <dialog aria-labelledby="project-name">
+      <div class="dialog-body">
+        <button class="icon-btn exit" aria-label="Close project">{{close}}</button>
+        <div id="detail"></div>
+      </div>
+    </dialog>
+    <dialog id="arcade" aria-labelledby="arcade-title">
+      <div class="machine">
+        <div class="gamebar">
+          <h2 id="arcade-title">{{gamepad}} Soda Run</h2>
+          <button
+            id="scores"
+            type="button"
+            aria-haspopup="dialog"
+            aria-controls="scoreboard"
+            aria-label="Scores and leaderboard"
+            title="High scores"
+          >
+            <svg
+              viewBox="0 0 22 22"
+              width="22"
+              height="22"
+              aria-hidden="true"
+              shape-rendering="crispEdges"
+            >
+              <path
+                fill="#211631"
+                d="M4 1h14v2h4v7h-2v2h-4v1h-2v3h3v2h2v4H3v-4h2v-2h3v-3H6v-1H2v-2H0V3h4Z"
+              />
+              <path
+                fill="#ffae30"
+                d="M6 3h10v7h-2v2h-2v6h4v2H6v-2h4v-6H8v-2H6ZM2 5h2v4H2Zm16 0h2v4h-2Z"
+              />
+              <path fill="#ffdb52" d="M6 3h8v6h-2v2H8V9H6Z" />
+              <path fill="#fffce5" d="M7 4h5v1H9v3H7Z" /></svg
+            ><span>Scores</span>
+          </button>
+          <button id="sound" type="button" aria-pressed="false">Sound off</button
+          ><button id="hold" class="icon-btn" type="button" aria-label="Pause game" hidden>
+            <svg viewBox="0 0 20 20" width="17" height="17" aria-hidden="true">
+              <path fill="currentColor" d="M3 2h5v16H3zm9 0h5v16h-5z" />
+            </svg></button
+          ><button id="leave" class="icon-btn" type="button" aria-label="Close game">
+            {{close}}
+          </button>
+        </div>
+        <canvas
+          id="screen"
+          width="960"
+          height="540"
+          aria-label="Soda Run. Jump twice and dash to beat the fridge."
+          aria-describedby="instructions"
+          tabindex="0"
+        ></canvas>
+        <div class="gamehelp">
+          <p id="instructions" role="status"></p>
+          <div class="game-buttons">
+            <button id="again" type="button" class="button" hidden>Restart</button>
+            <button id="play" type="button" class="button primary">Start run</button>
+            <button id="jump" type="button" class="button control" hidden>
+              Jump <kbd>Space</kbd>
+            </button>
+            <button id="boost" type="button" class="button primary control" hidden>
+              Dash <kbd>Shift</kbd>
+            </button>
+            <button id="optionA" type="button" class="button perk" hidden></button>
+            <button id="optionB" type="button" class="button perk" hidden></button>
+          </div>
+        </div>
+      </div>
+      <dialog id="scoreboard" aria-labelledby="scores-title">
+        <div class="board-inner">
+          <div class="board-head">
+            <h3 id="scores-title">High scores</h3>
+            <button type="button" id="board-close" class="icon-btn" aria-label="Back to game">
+              {{close}}
+            </button>
+          </div>
+          <div id="score-entry" hidden>
+            <label for="score-name">Public nickname</label>
+            <div class="score-controls">
+              <select id="score-name"></select
+              ><button id="post-score" class="button primary" type="button">Post score</button>
+            </div>
+          </div>
+          <p id="score-status" role="status"></p>
+          <ol id="score-list" aria-label="Top ten Soda Run scores"></ol>
+        </div>
+      </dialog>
+    </dialog>
+  </body>
+</html>
